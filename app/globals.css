@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   DESIGN TOKENS
+   Every color and typeface on the site comes from here.
+------------------------------------------------------------------- */
+@theme {
+  --color-*: initial;
+  --color-burgundy: #641e2b;
+  --color-burgundy-deep: #3a1019; /* burgundy darkened, for depth */
+  --color-gold: #c9a45c;
+  --color-cream: #f8f3e9;
+  --color-charcoal: #252525;
+  --color-white: #ffffff;
+
+  /* Latin letters use Marcellus, Japanese falls through to Shippori Mincho. */
+  --font-display: "Marcellus", "Shippori Mincho B1", "Yu Mincho", serif;
+  --font-body: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", sans-serif;
+
+  --text-hero: clamp(2.3rem, 1.2rem + 3.55vw, 4.5rem);
+  --text-title: clamp(2rem, 1.5rem + 2vw, 3.25rem);
+  --text-card: 1.375rem;
+  --text-lead: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4.7rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--color-cream);
+    color: var(--color-charcoal);
+    font-family: var(--font-body);
+    line-height: 1.75;
+    overflow-x: clip;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    line-height: 1.18;
+    text-wrap: balance;
+  }
+  :lang(ja) :is(h1, h2, h3),
+  :is(h1, h2, h3):lang(ja) {
+    font-weight: 500;
+    line-height: 1.45;
+    letter-spacing: 0.02em;
+    word-break: auto-phrase;
+  }
+  p { text-wrap: pretty; }
+  main :is(p, h1, h2, h3) { white-space: pre-line; } /* line breaks typed in the editor */
+  :lang(ja) p {
+    line-height: 2;
+    line-break: strict;
+  }
+  a, button { -webkit-tap-highlight-color: transparent; }
+  button:not(:disabled) { cursor: pointer; }
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+  }
+  ::selection { background: var(--color-gold); color: var(--color-charcoal); }
+  dialog::backdrop { background: rgb(37 37 37 / 0.6); }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+}
+
+/* Page gutter + maximum width, shared by every section and future page */
+@utility shell {
+  width: 100%;
+  max-width: 84rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 3.5rem);
+}
+/* Vertical rhythm for a section */
+@utility section-y {
+  padding-block: clamp(4.5rem, 9vw, 8.5rem);
+}
+
+@keyframes scroll-cue {
+  0% { transform: translateY(-100%); }
+  60%, 100% { transform: translateY(100%); }
+}
+@utility scroll-cue-line {
+  animation: scroll-cue 2.4s cubic-bezier(0.6, 0, 0.2, 1) infinite;
+}
+
+/* While editing, parts of the page that can be changed show an outline */
+[data-editing] [data-edit]:not(header) { cursor: pointer; }
+[data-editing] :is(section[data-edit], footer[data-edit], [data-edit-item]):hover {
+  outline: 3px solid var(--color-gold);
+  outline-offset: -3px;
+}

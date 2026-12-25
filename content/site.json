@@ -1,0 +1,625 @@
+{
+  "company": {
+    "logo": "",
+    "name": {
+      "en": "DD Co., Ltd.",
+      "ja": "DD株式会社"
+    },
+    "intro": {
+      "en": "A Japan-based company inspired by the heritage of India and Nepal.",
+      "ja": "インドとネパールの文化を大切にする、日本の企業です。"
+    },
+    "contact": {
+      "phone": "06-7163-0155",
+      "email": "",
+      "address": {
+        "en": "2-4-19 Miyakojima-minamidori, Miyakojima-ku, Osaka 534-0023",
+        "ja": "〒534-0023 大阪府大阪市都島区都島南通2丁目4-19"
+      }
+    },
+    "social": {
+      "instagram": "",
+      "facebook": "",
+      "line": "",
+      "x": ""
+    },
+    "copyright": "© 2026 DD Co., Ltd. All Rights Reserved."
+  },
+  "menu": {
+    "home": {
+      "en": "Home",
+      "ja": "ホーム"
+    },
+    "about": {
+      "en": "About Us",
+      "ja": "会社案内"
+    },
+    "news": {
+      "en": "News",
+      "ja": "お知らせ"
+    },
+    "services": {
+      "en": "Services",
+      "ja": "事業内容"
+    },
+    "work": {
+      "en": "Our Work",
+      "ja": "事業実績"
+    },
+    "branches": {
+      "en": "Our Branches",
+      "ja": "拠点一覧"
+    },
+    "contact": {
+      "en": "Contact",
+      "ja": "お問い合わせ"
+    }
+  },
+  "hero": {
+    "image": "/images/hero.jpg",
+    "title": {
+      "en": "Connecting Cultures, Creating Opportunities.",
+      "ja": "文化をつなぎ、\n未来の可能性を創造する。"
+    },
+    "text": {
+      "en": "DD Co., Ltd. is a Japan-based company inspired by Indian and Nepali heritage, delivering quality services, meaningful experiences, and new opportunities through professionalism and innovation.",
+      "ja": "DD株式会社は、インドとネパールの豊かな文化を大切にし、日本の品質と信頼を基盤として、多様なサービスと新しい価値を創造する企業です。"
+    },
+    "primary": {
+      "en": "Discover Our Company",
+      "ja": "会社について"
+    },
+    "secondary": {
+      "en": "Explore Our Services",
+      "ja": "事業内容を見る"
+    }
+  },
+  "about": {
+    "title": {
+      "en": "Who We Are",
+      "ja": "私たちについて"
+    },
+    "image": "/images/about.jpg",
+    "imageAlt": {
+      "en": "Sunlight falling through carved lattice windows onto the floor of a quiet hall",
+      "ja": "透かし格子の窓から光が差し込む静かな回廊"
+    },
+    "text": {
+      "en": "DD Co., Ltd. is a growing company in Japan that brings together cultural diversity, business creativity, and a commitment to quality. Inspired by the traditions of India and Nepal and guided by Japanese professionalism, we aim to create valuable experiences and build lasting relationships.",
+      "ja": "DD株式会社は、文化の多様性、ビジネスの創造性、そして品質へのこだわりを大切にしながら成長を続ける、日本の企業です。インドとネパールの伝統に学び、日本のプロフェッショナリズムを指針として、価値ある体験と末永い信頼関係を築いてまいります。"
+    },
+    "button": {
+      "en": "Learn More About Us",
+      "ja": "会社案内を詳しく見る"
+    }
+  },
+  "news": {
+    "title": {
+      "en": "News",
+      "ja": "お知らせ"
+    },
+    "intro": {
+      "en": "The latest from DD Co., Ltd. and our restaurants.",
+      "ja": "DD株式会社と各店舗からの最新情報をお届けします。"
+    },
+    "items": [
+      {
+        "id": "sample",
+        "date": "2026-12-25",
+        "title": {
+          "en": "Your news title",
+          "ja": "お知らせのタイトル"
+        },
+        "text": {
+          "en": "Write your news here, for example a new menu, a holiday or a change of hours.",
+          "ja": "新メニュー、休業日、営業時間の変更など、お知らせの内容をここに入力してください。"
+        },
+        "image": "",
+        "link": "",
+        "placeholder": true
+      }
+    ]
+  },
+  "services": {
+    "title": {
+      "en": "What We Do",
+      "ja": "事業内容"
+    },
+    "intro": {
+      "en": "Our services bring people together around quality and care.",
+      "ja": "品質と心配りを大切に、人と人をつなぐサービスをお届けします。"
+    },
+    "link": {
+      "en": "Learn More",
+      "ja": "詳しく見る"
+    },
+    "items": [
+      {
+        "title": {
+          "en": "Restaurants",
+          "ja": "レストラン事業"
+        },
+        "text": {
+          "en": "We run three restaurants in Osaka: Kyobashi, Kawachi-Yamamoto and Basuri.",
+          "ja": "大阪府内で京橋店、河内山本店、バスリの3店舗を運営しています。"
+        },
+        "section": "restaurants"
+      },
+      {
+        "title": {
+          "en": "Service name 2",
+          "ja": "サービス名 2"
+        },
+        "text": {
+          "en": "One or two sentences describing this service go here.",
+          "ja": "このサービスの説明文を1〜2文で入れてください。"
+        },
+        "placeholder": true
+      },
+      {
+        "title": {
+          "en": "Service name 3",
+          "ja": "サービス名 3"
+        },
+        "text": {
+          "en": "One or two sentences describing this service go here.",
+          "ja": "このサービスの説明文を1〜2文で入れてください。"
+        },
+        "placeholder": true
+      },
+      {
+        "title": {
+          "en": "Service name 4",
+          "ja": "サービス名 4"
+        },
+        "text": {
+          "en": "One or two sentences describing this service go here.",
+          "ja": "このサービスの説明文を1〜2文で入れてください。"
+        },
+        "placeholder": true
+      },
+      {
+        "title": {
+          "en": "Service name 5",
+          "ja": "サービス名 5"
+        },
+        "text": {
+          "en": "One or two sentences describing this service go here.",
+          "ja": "このサービスの説明文を1〜2文で入れてください。"
+        },
+        "placeholder": true
+      },
+      {
+        "title": {
+          "en": "Service name 6",
+          "ja": "サービス名 6"
+        },
+        "text": {
+          "en": "One or two sentences describing this service go here.",
+          "ja": "このサービスの説明文を1〜2文で入れてください。"
+        },
+        "placeholder": true
+      }
+    ]
+  },
+  "brands": {
+    "title": {
+      "en": "Our Restaurant Brands",
+      "ja": "運営レストランブランド"
+    },
+    "intro": {
+      "en": "Discover the dining experiences and restaurant brands operated by DD Co., Ltd. across Japan.",
+      "ja": "DD株式会社が日本で運営する、レストランブランドと食の体験をご紹介します。"
+    },
+    "button": {
+      "en": "Explore Restaurant",
+      "ja": "レストランを見る"
+    },
+    "operatedBy": {
+      "en": "Operated by DD Co., Ltd.",
+      "ja": "運営：DD株式会社"
+    },
+    "locations": {
+      "en": "Locations",
+      "ja": "店舗情報"
+    },
+    "menu": {
+      "en": "Menu",
+      "ja": "メニュー"
+    },
+    "menuSoon": {
+      "en": "The menu will appear here soon. Please call the restaurant for today's dishes.",
+      "ja": "メニューは準備中です。本日のお料理は店舗までお電話でお問い合わせください。"
+    },
+    "photos": {
+      "en": "Photos",
+      "ja": "写真"
+    },
+    "viewLocations": {
+      "en": "See Locations",
+      "ja": "店舗を見る"
+    },
+    "back": {
+      "en": "All restaurant brands",
+      "ja": "ブランド一覧へ"
+    },
+    "others": {
+      "en": "Our other restaurant brands",
+      "ja": "その他のレストランブランド"
+    },
+    "parentText": {
+      "en": "DD Co., Ltd. is the parent company behind this restaurant, inspired by Indian and Nepali heritage and guided by Japanese professionalism.",
+      "ja": "DD株式会社は、インドとネパールの文化を大切にし、日本のプロフェッショナリズムを指針として、このレストランを運営しています。"
+    },
+    "items": [
+      {
+        "slug": "flavor-fusion",
+        "look": "bar",
+        "logo": "",
+        "lettering": {
+          "main": "Flavor Fusion",
+          "sub": "Asian Dining & Bar"
+        },
+        "name": {
+          "en": "Flavor Fusion Asian Dining & Bar",
+          "ja": "フレーバーフュージョン アジアンダイニング&バー"
+        },
+        "text": {
+          "en": "Experience the rich flavors of India, Nepal, Thailand and other Asian cuisines in one dining destination.",
+          "ja": "インド、ネパール、タイをはじめとするアジア各国の豊かな味わいを、ひとつの場所でお楽しみいただけます。"
+        },
+        "photos": [
+          {
+            "src": "/images/brands/flavor-fusion-1.jpg",
+            "alt": {
+              "en": "Evening dining room with a bar and a glowing lattice screen",
+              "ja": "バーカウンターと光る格子のある夜のダイニング"
+            }
+          },
+          {
+            "src": "/images/brands/flavor-fusion-2.jpg",
+            "alt": {
+              "en": "Bowls of curry, rice, noodles and flatbread on a dark table",
+              "ja": "カレー、ライス、麺、パンが並ぶ黒いテーブル"
+            }
+          }
+        ],
+        "samplePhotos": true,
+        "menu": []
+      },
+      {
+        "slug": "basuri",
+        "look": "heritage",
+        "logo": "",
+        "lettering": {
+          "main": "Basuri",
+          "sub": "Nepal Indian Restaurant"
+        },
+        "name": {
+          "en": "Nepal Indian Restaurant Basuri",
+          "ja": "ネパールインドレストラン バスリ"
+        },
+        "text": {
+          "en": "Nepali and Indian cooking in Tennoji, Osaka, open every day.",
+          "ja": "大阪・天王寺で、ネパール料理とインド料理を毎日お楽しみいただけます。"
+        },
+        "photos": [
+          {
+            "src": "/images/brands/basuri-1.jpg",
+            "alt": {
+              "en": "Bright dining room with three burgundy arches and wooden tables",
+              "ja": "えんじ色のアーチと木のテーブルが並ぶ明るい店内"
+            }
+          },
+          {
+            "src": "/images/brands/basuri-2.jpg",
+            "alt": {
+              "en": "Brass plate of dumplings around a small bowl of sauce",
+              "ja": "真鍮の皿に並ぶ餃子とソースの小鉢"
+            }
+          }
+        ],
+        "samplePhotos": true,
+        "menu": []
+      }
+    ]
+  },
+  "work": {
+    "title": {
+      "en": "Our Work & Achievements",
+      "ja": "事業実績"
+    },
+    "intro": {
+      "en": "A look at our business, our hospitality and the people behind both.",
+      "ja": "事業、おもてなし、そしてそれを支える人々をご紹介します。"
+    },
+    "button": {
+      "en": "View All Our Work",
+      "ja": "すべての実績を見る"
+    },
+    "items": [
+      {
+        "title": {
+          "en": "Business activities",
+          "ja": "事業活動"
+        },
+        "text": {
+          "en": "Project name, date and a short description.",
+          "ja": "プロジェクト名、日付、短い説明文"
+        },
+        "image": "/images/work-business.jpg",
+        "alt": {
+          "en": "Long meeting table in front of a kumiko lattice screen",
+          "ja": "組子の障子を背にした会議室の長いテーブル"
+        },
+        "placeholder": true
+      },
+      {
+        "title": {
+          "en": "Restaurants and hospitality",
+          "ja": "レストラン・ホスピタリティ"
+        },
+        "text": {
+          "en": "Project name, date and a short description.",
+          "ja": "プロジェクト名、日付、短い説明文"
+        },
+        "image": "/images/work-hospitality.jpg",
+        "alt": {
+          "en": "Brass plate with rice and four small bowls on a burgundy cloth",
+          "ja": "えんじ色の敷物に置かれた真鍮の皿と4つの小鉢"
+        },
+        "placeholder": true
+      },
+      {
+        "title": {
+          "en": "Company activities",
+          "ja": "社内活動"
+        },
+        "text": {
+          "en": "Event name, date and a short description.",
+          "ja": "イベント名、日付、短い説明文"
+        },
+        "image": "/images/work-company.jpg",
+        "alt": {
+          "en": "Rows of lit brass oil lamps",
+          "ja": "灯りのともる真鍮のオイルランプの列"
+        },
+        "placeholder": true
+      },
+      {
+        "title": {
+          "en": "Team and workplace",
+          "ja": "チーム・職場"
+        },
+        "text": {
+          "en": "Team name and a short description.",
+          "ja": "チーム名と短い説明文"
+        },
+        "image": "/images/work-team.jpg",
+        "alt": {
+          "en": "Bright office with shared wooden desks and brass pendant lamps",
+          "ja": "木の共用デスクと真鍮のペンダントライトがある明るいオフィス"
+        },
+        "placeholder": true
+      }
+    ]
+  },
+  "branches": {
+    "title": {
+      "en": "Growing Across Japan",
+      "ja": "日本全国への展開"
+    },
+    "intro": {
+      "en": "We are based in Osaka today, with the ambition to serve communities across the country.",
+      "ja": "現在は大阪を拠点に、全国の地域へサービスを届けることを目指しています。"
+    },
+    "button": {
+      "en": "View Details",
+      "ja": "詳細を見る"
+    },
+    "items": [
+      {
+        "id": "kyobashi",
+        "brand": "flavor-fusion",
+        "name": {
+          "en": "Flavor Fusion Asian Dining & Bar Kyobashi",
+          "ja": "フレーバーフュージョン アジアンダイニング&バー 京橋店"
+        },
+        "city": {
+          "en": "Miyakojima-ku, Osaka",
+          "ja": "大阪市都島区"
+        },
+        "address": {
+          "en": "2-4-19 Miyakojima-minamidori, Miyakojima-ku, Osaka 534-0023",
+          "ja": "〒534-0023 大阪府大阪市都島区都島南通2丁目4-19"
+        },
+        "phone": "06-7163-0155",
+        "hours": {
+          "en": "Every day, 11:00–23:00",
+          "ja": "毎日 11:00〜23:00"
+        },
+        "mapQuery": "大阪府大阪市都島区都島南通2丁目4-19",
+        "image": "",
+        "pin": {
+          "x": 149.6,
+          "y": 141.7,
+          "label": {
+            "en": "Kyobashi",
+            "ja": "京橋"
+          },
+          "labelX": 74,
+          "labelY": -34
+        }
+      },
+      {
+        "id": "kawachi-yamamoto",
+        "brand": "flavor-fusion",
+        "name": {
+          "en": "Flavor Fusion Asian Dining & Bar Kawachi-Yamamoto",
+          "ja": "フレーバーフュージョン アジアンダイニング&バー 河内山本店"
+        },
+        "city": {
+          "en": "Yao, Osaka",
+          "ja": "大阪府八尾市"
+        },
+        "address": {
+          "en": "Fukuda Bldg. 1F, 1-6-8 Yamamotocho-minami, Yao, Osaka 581-0013",
+          "ja": "〒581-0013 大阪府八尾市山本町南1丁目6-8 福田ビル1F"
+        },
+        "phone": "072-934-2685",
+        "hours": {
+          "en": "Every day, 11:00–22:30",
+          "ja": "毎日 11:00〜22:30"
+        },
+        "mapQuery": "大阪府八尾市山本町南1丁目6-8",
+        "image": "",
+        "pin": {
+          "x": 178.4,
+          "y": 170.7,
+          "label": {
+            "en": "Kawachi-Yamamoto",
+            "ja": "河内山本"
+          },
+          "labelX": 38,
+          "labelY": 0
+        }
+      },
+      {
+        "id": "basuri",
+        "brand": "basuri",
+        "name": {
+          "en": "Nepal Indian Restaurant Basuri",
+          "ja": "ネパールインドレストラン バスリ"
+        },
+        "city": {
+          "en": "Tennoji-ku, Osaka",
+          "ja": "大阪市天王寺区"
+        },
+        "address": {
+          "en": "Tatsumi Bldg. 1F, 4-10-4 Daido, Tennoji-ku, Osaka 543-0052",
+          "ja": "〒543-0052 大阪府大阪市天王寺区大道4丁目10-4 たつみビル1F"
+        },
+        "phone": "06-7777-0407",
+        "hours": {
+          "en": "Every day, 11:00–23:00",
+          "ja": "毎日 11:00〜23:00"
+        },
+        "mapQuery": "大阪府大阪市天王寺区大道4丁目10-4",
+        "image": "",
+        "pin": {
+          "x": 144.8,
+          "y": 161.2,
+          "label": {
+            "en": "Basuri",
+            "ja": "バスリ"
+          },
+          "labelX": -62,
+          "labelY": 0
+        }
+      }
+    ]
+  },
+  "reasons": {
+    "title": {
+      "en": "Why Work With Us?",
+      "ja": "DD株式会社が選ばれる理由"
+    },
+    "items": [
+      {
+        "icon": "culture",
+        "title": {
+          "en": "Cultural Diversity",
+          "ja": "文化の多様性"
+        },
+        "text": {
+          "en": "Indian, Nepali and Japanese perspectives meet in our work, so we see each task from more than one side.",
+          "ja": "インド、ネパール、日本の視点を持ち寄り、一つの仕事を多面的にとらえます。"
+        }
+      },
+      {
+        "icon": "quality",
+        "title": {
+          "en": "Japanese Quality Standards",
+          "ja": "日本の品質基準"
+        },
+        "text": {
+          "en": "We hold ourselves to the care, punctuality and attention to detail that business in Japan expects.",
+          "ja": "丁寧さ、時間の正確さ、細部への配慮という、日本のビジネスで求められる基準を守ります。"
+        }
+      },
+      {
+        "icon": "care",
+        "title": {
+          "en": "Customer Satisfaction",
+          "ja": "お客様の満足"
+        },
+        "text": {
+          "en": "We listen first, respond clearly and treat every customer as a guest.",
+          "ja": "まずお話を伺い、分かりやすくお応えし、すべてのお客様を大切なゲストとしてお迎えします。"
+        }
+      },
+      {
+        "icon": "growth",
+        "title": {
+          "en": "Continuous Growth and Innovation",
+          "ja": "継続的な成長と革新"
+        },
+        "text": {
+          "en": "We keep learning, improve how we work and stay open to new ideas and partners.",
+          "ja": "学び続け、仕事の進め方を見直し、新しい発想やパートナーとの出会いを歓迎します。"
+        }
+      }
+    ]
+  },
+  "cta": {
+    "title": {
+      "en": "Let's Build Something Great Together.",
+      "ja": "ともに、新しい価値と\n未来を創造しましょう。"
+    },
+    "text": {
+      "en": "Whether you are looking for a business partnership, our services, or new opportunities, we would love to hear from you.",
+      "ja": "業務提携のご相談、サービスに関するお問い合わせ、新しい機会のご提案など、お気軽にご連絡ください。"
+    },
+    "button": {
+      "en": "Contact Our Team",
+      "ja": "お問い合わせ"
+    }
+  },
+  "extras": [],
+  "layout": [
+    {
+      "id": "about"
+    },
+    {
+      "id": "news"
+    },
+    {
+      "id": "services"
+    },
+    {
+      "id": "restaurants"
+    },
+    {
+      "id": "work"
+    },
+    {
+      "id": "branches"
+    },
+    {
+      "id": "reasons"
+    },
+    {
+      "id": "contact"
+    }
+  ],
+  "seo": {
+    "title": {
+      "en": "DD Co., Ltd. | Connecting Cultures, Creating Opportunities",
+      "ja": "DD株式会社 | 文化をつなぎ、未来の可能性を創造する"
+    },
+    "description": {
+      "en": "DD Co., Ltd. is a Japan-based company inspired by Indian and Nepali heritage, delivering quality services and meaningful experiences.",
+      "ja": "DD株式会社は、インドとネパールの豊かな文化を大切にし、日本の品質と信頼を基盤として、多様なサービスと新しい価値を創造する企業です。"
+    }
+  }
+}
