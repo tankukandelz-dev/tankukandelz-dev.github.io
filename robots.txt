@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://tankukandelz-dev.github.io/sitemap.xml
